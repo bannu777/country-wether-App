@@ -1,6 +1,6 @@
 <div class="container">
 
-  <!-- SEARCH -->
+  
   <input
     type="text"
     [(ngModel)]="searchText"
@@ -8,7 +8,7 @@
     placeholder="Search country..."
   />
 
-  <!-- COUNTRY LIST -->
+  
   <div *ngIf="!selectedCountry">
 
     <div *ngFor="let country of filteredCountries" class="card">
@@ -23,7 +23,7 @@
 
   </div>
 
-  <!-- DETAILS -->
+  
   <div *ngIf="selectedCountry" class="details">
 
     <button (click)="goBack()">⬅ Back</button>

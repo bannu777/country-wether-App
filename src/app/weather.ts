@@ -4,7 +4,7 @@ import { HttpClient } from '@angular/common/http';
 @Injectable({ providedIn: 'root' })
 export class Weather {
 
-  private apiKey = '2daa4fd5d5fef9b015e609f3ae9abee1'; // 🔴 replace this
+  private apiKey = '2daa4fd5d5fef9b015e609f3ae9abee1';
 
   constructor(private http: HttpClient) {}
 
