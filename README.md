@@ -1,3 +1,12 @@
+## working
+type countries in search box  it will filter countries based on what u search 
+
+each country has details button
+
+clicking details button will give weather information and country's information.
+
+
+
 # WeatherApp
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.2.
