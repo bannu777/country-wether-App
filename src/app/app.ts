@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, ChangeDetectorRef, Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Country } from './country'; 
@@ -22,7 +22,8 @@ export class App implements OnInit {
 
   constructor(
     private countryService: Country,
-    private weatherService: Weather
+    private weatherService: Weather,
+    private cd : ChangeDetectorRef
   ) {}
 
   ngOnInit() {
@@ -53,11 +54,12 @@ export class App implements OnInit {
     const lat = country.latlng?.[0];
     const lon = country.latlng?.[1];
 
-    if (lat && lon) {
+    if (lat != null && lon != null) {
       this.weatherService.getWeather(lat, lon).subscribe({
         next: (data) => {
           console.log("Weather:", data);
-          this.weather = data;
+          this.weather = {...data};
+          this.cd.detectChanges();
         },
         error: (err) => console.error("Weather Error:", err)
       });

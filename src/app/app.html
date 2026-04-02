@@ -38,8 +38,8 @@
 
     <div *ngIf="weather">
       <h3>🌦 Weather</h3>
-      <p><b>Temperature:</b> {{ weather.main.temp }} °C</p>
-      <p><b>Condition:</b> {{ weather.weather[0].description }}</p>
+      <p><b>Temperature:</b> {{ weather?.main?.temp }} °C</p>
+      <p><b>Condition:</b> {{ weather?.weather?.[0]?.description }}</p>
     </div>
 
   </div>
